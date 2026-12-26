@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
+sample.html
+# 自己的交易紀錄不要上傳，只留範例
+*.csv
+!examples/*.csv
